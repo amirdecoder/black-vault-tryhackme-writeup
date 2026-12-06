@@ -166,7 +166,7 @@ cat /home/courier/user.txt
 ```
 
 ```
-THM{gh0st_l3ft_th3_d00r_0p3n}
+THM{example_flag}
 ```
 
 **Chain so far:** SQLi → session → IDOR → hash → wordlist → credentials → shell.
@@ -246,7 +246,7 @@ ls -l /tmp/vaultshell
 
 ```
 uid=1002(courier) gid=1002(courier) euid=0(root) groups=1002(courier)
-THM{b4ckup_t00l_n3v3r_trust3d_p4th}
+THM{example_flag}
 ```
 
 ---
@@ -276,7 +276,7 @@ tail -3 /root/black_vault/contract.txt
 ```
 They read clause 9. They signed anyway.
 
-THE ORIGINAL SIN: THM{th3_an0nym0us_cl13nt_w4s_ins1d3}
+THE ORIGINAL SIN: THM{example_flag}
 ```
 
 **The twist:** GHOST was the founder, not a victim. The Review Desk sold client manifests, Administration disabled the auditors — and the anonymous client who hired you is one of the signatories.
@@ -297,4 +297,4 @@ THE ORIGINAL SIN: THM{th3_an0nym0us_cl13nt_w4s_ins1d3}
 
 ---
 
-*Write-up by **amirdecoder** for the [BLACK VAULT room on TryHackMe](https://tryhackme.com/room/blackvault2c).*
+*Write-up by **amirdecoder** for the [BLACK VAULT room on TryHackMe](https://tryhackme.com/room/black-vault).*
