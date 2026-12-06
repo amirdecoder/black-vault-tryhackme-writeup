@@ -1,5 +1,7 @@
 # BLACK VAULT — TryHackMe Writeup & Walkthrough (Hard)
 
+![BLACK VAULT — TryHackMe room banner](banner.webp)
+
 > **Official write-up for the [BLACK VAULT](https://tryhackme.com/room/blackvault2c) room on TryHackMe** — a Hard web + Linux privilege-escalation challenge. Full solution with every command, real output and all three flags, written by **amirdecoder**.
 
 **Author:** amirdecoder · **Room:** [BLACK VAULT](https://tryhackme.com/room/blackvault2c) · **Difficulty:** Hard · **Time:** ~180 min · **Category:** Web / Privilege Escalation
