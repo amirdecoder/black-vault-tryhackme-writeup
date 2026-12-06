@@ -287,9 +287,9 @@ THE ORIGINAL SIN: THM{example_flag}
 
 | Flag | Location |
 |---|---|
-| `THM{gh0st_l3ft_th3_d00r_0p3n}` | `/home/courier/user.txt` |
-| `THM{b4ckup_t00l_n3v3r_trust3d_p4th}` | `/root/root.txt` |
-| `THM{th3_an0nym0us_cl13nt_w4s_ins1d3}` | decrypted contract (bonus) |
+| `THM{example_flag}` | `/home/courier/user.txt` |
+| `THM{example_flag}` | `/root/root.txt` |
+| `THM{example_flag}` | decrypted contract (bonus) |
 
 ## Vulnerability chain
 
