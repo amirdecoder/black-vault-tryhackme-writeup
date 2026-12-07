@@ -1,6 +1,6 @@
 # BLACK VAULT — TryHackMe Writeup & Walkthrough (Hard)
 
-![BLACK VAULT — TryHackMe room banner](banner.webp)
+![BLACK VAULT — TryHackMe room banner](bannerWalkthrough.webp)
 
 > **Official guide for the [BLACK VAULT](https://tryhackme.com/room/black-vault) room on TryHackMe** — a Hard web + Linux privilege-escalation challenge. **Part 1** is the story walkthrough: start the machine, walk the sites and live the narrative. **Part 2** is the technical write-up: every command, real captured output and the location of every flag. Written by **amirdecoder**.
 
